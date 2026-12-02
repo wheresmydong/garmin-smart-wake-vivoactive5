@@ -1,0 +1,12 @@
+# Local builds, logs, keys, and scratch probes
+builds/
+logs/
+probe/
+START_HERE.md
+.DS_Store
+*.prg
+*.debug.xml
+*.der
+*.pem
+*.bak
+*.TXT
